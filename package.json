@@ -16,7 +16,7 @@
     "@sanity/vision": "^4.10.2",
     "dotenv": "^17.2.3",
     "lucide-react": "latest",
-    "next": "latest",
+    "next": "15.5.8",
     "next-sanity": "^11.4.2",
     "react": "latest",
     "react-dom": "latest",
